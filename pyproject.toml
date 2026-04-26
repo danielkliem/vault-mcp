@@ -1,0 +1,20 @@
+[project]
+name = "vault-mcp"
+version = "0.1.0"
+description = "An opinionated MCP server for capturing Claude conversations into an Obsidian vault."
+requires-python = ">=3.10"
+dependencies = [
+    "fastmcp>=3.0.0,<4.0.0",
+]
+license = { text = "MIT" }
+authors = [{ name = "Daniel Kliem" }]
+
+[project.urls]
+Homepage = "https://github.com/danielkliem/vault-mcp"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["server"]
